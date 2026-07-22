@@ -39,4 +39,4 @@ function boasVindas(nome) {
 | html   | sim     | ativo  |
 | markdom| sim     | ativo  |
 
-![PC](pc.jpg)
+![PC](https://github.com/Maria-Isatoni/aula_teste/blob/main/pc-gamer.png)
